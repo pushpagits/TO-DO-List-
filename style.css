@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background 0.3s ease;
+}
+.container {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+.input-container {
+    display: flex;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+#task-input {
+    flex: 1 1 70%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #ddd;
+    border-radius: 6px 0 0 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+#task-input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+#add-task-btn {
+    padding: 0.75rem 1rem;
+    border: none;
+    background: linear-gradient(45deg, #28a745, #218838);
+    color: white;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+#add-task-btn:hover {
+    background: linear-gradient(45deg, #218838, #1e7e34);
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+li {
+    background: #f9f9f9;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+    transform: scale(1);
+}
+li:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+li.completed {
+    background: #e9f5e9;
+    text-decoration: none;
+    color: #28a745;
+}
+li.completed::before {
+    content: '✅';
+    margin-right: 0.75rem;
+}
+li button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+li button:hover {
+    background: #c82333;
+}
+li button::before {
+    content: '✖';
+    margin-right: 0.25rem;
+}
